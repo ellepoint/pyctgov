@@ -1,0 +1,52 @@
+# Python Bytecode and Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python Virtual Environments
+venv/
+env/
+.venv/
+.env/
+*/activate
+
+# Build & Distribution Artifacts
+build/
+dist/
+*.egg-info/
+sdist/
+*.egg
+*.tar.gz
+*.whl
+
+# Testing & Coverage
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# Project-Specific Cache (from requests-cache)
+pyctgov_cache.sqlite
+*.sqlite
+*.sqlite-journal
+
+# Project-Specific Test Outputs
+*.jsonl
+*.csv
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE & Editor specific
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Sensitive files
+.env
+*.env

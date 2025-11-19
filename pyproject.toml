@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyctgov"
+version = "0.1.0"
+authors = [
+  { name="Karina Michelle", email="dev@ellepoint.com" },
+]
+description = "A simple Python client for the ClinicalTrials.gov API V2.0"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "requests>=2.31.0",
+    "requests-cache>=1.1.0",
+    "ratelimit>=2.2.1",
+]
