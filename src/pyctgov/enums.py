@@ -1,5 +1,6 @@
 from enum import StrEnum, auto
 
+
 class StudyStatus(StrEnum):
     ACTIVE_NOT_RECRUITING = auto()
     COMPLETED = auto()
@@ -16,10 +17,12 @@ class StudyStatus(StrEnum):
     WITHELD = auto()
     UNKNOWN = auto()
 
+
 class StudyType(StrEnum):
     INTERVENTIONAL = auto()
     OBSERVATIONAL = auto()
     EXPANDED_ACCESS = auto()
+
 
 class StudyPhase(StrEnum):
     NA = auto()
@@ -28,6 +31,7 @@ class StudyPhase(StrEnum):
     PHASE2 = auto()
     PHASE3 = auto()
     PHASE4 = auto()
+
 
 class StandardAge(StrEnum):
     CHILD = auto()
