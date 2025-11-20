@@ -38,7 +38,7 @@ class ClinicalTrialsClient:
         except requests.RequestException as e:
             raise RuntimeError(f"API request failed: {e}")
 
-    def search_studies(self,
+    def get_studies(self,
                        query: Optional[str] = None,
                        status: Optional[str] = None,
                        page_size: int = 10,
@@ -59,10 +59,10 @@ class ClinicalTrialsClient:
         params['pageSize'] = page_size
         params['format'] = format.lower()
 
-        current_page_token = None
+        next_page_token = None
         while True:
-            if current_page_token:
-                params['pageToken'] = current_page_token
+            if next_page_token:
+                params['pageToken'] = next_page_token
             elif 'pageToken' in params:
                 del params['pageToken']
             
@@ -70,11 +70,10 @@ class ClinicalTrialsClient:
 
             if params['format'] == 'json':
                 yield response.json().get('studies', [])
-                current_page_token = response.json().get('nextPageToken')
+                next_page_token = response.json().get('nextPageToken')
             else:
                 yield response.text
-                current_page_token = response.headers.get('x-next-page-token')
+                next_page_token = response.headers.get('x-next-page-token')
             
-            if not current_page_token:
+            if not next_page_token:
                 break
-
