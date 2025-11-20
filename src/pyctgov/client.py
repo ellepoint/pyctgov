@@ -38,6 +38,14 @@ class ClinicalTrialsClient:
         except requests.RequestException as e:
             raise RuntimeError(f"API request failed: {e}")
 
+    def get_version_info(self):
+        """
+        Retrieve version information from the API.
+        """
+        endpoint = "version"
+        response = self._get(endpoint)
+        return response.json()
+
     def get_studies(self,
                        query: Optional[str] = None,
                        status: Optional[str] = None,
