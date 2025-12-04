@@ -1,5 +1,5 @@
 from .client import ClinicalTrialsClient
-from .enums import StandardAge, StudyPhase, StudyStatus, StudyType
+from .enums import ResponseFormat, StandardAge, StudyPhase, StudyStatus, StudyType
 
 __all__ = [
     "ClinicalTrialsClient",
@@ -7,4 +7,5 @@ __all__ = [
     "StudyType",
     "StudyPhase",
     "StandardAge",
+    "ResponseFormat",
 ]

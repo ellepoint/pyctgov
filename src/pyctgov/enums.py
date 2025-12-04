@@ -37,3 +37,11 @@ class StandardAge(StrEnum):
     CHILD = auto()
     ADULT = auto()
     OLDER_ADULT = auto()
+
+
+class ResponseFormat(StrEnum):
+    JSON = "json"
+    CSV = "csv"
+    JSON_ZIP = "json.zip"
+    FHIR = "fhir.json"
+    RIS = "ris"
