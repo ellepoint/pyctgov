@@ -276,4 +276,3 @@ Karina Michelle (dev@ellepoint.com)
 ## Links
 
 - [ClinicalTrials.gov API Documentation](https://clinicaltrials.gov/data-api/api)
-- [API v2.0 Migration Guide](https://clinicaltrials.gov/data-api/about-api/migration-guide)
